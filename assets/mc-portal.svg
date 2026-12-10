@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 124" width="880" height="124">
+  <defs>
+    <linearGradient id="portalBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#120922"/>
+      <stop offset="55%" stop-color="#170d2e"/>
+      <stop offset="100%" stop-color="#120922"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .txt { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'Consolas', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', monospace, sans-serif; }
+    .p1 { animation: floatP 2.8s infinite ease-in-out; }
+    .p2 { animation: floatP 3.4s infinite ease-in-out 1.2s; }
+    @keyframes floatP {
+      0%, 100% { opacity: 0.9; transform: translateY(0px); }
+      50% { opacity: 0.25; transform: translateY(-6px); }
+    }
+  </style>
+
+  <!-- Obsidian & Enchanted Purple Frame -->
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="0" width="880" height="124" fill="#06030d"/>
+    <rect x="2" y="2" width="876" height="120" fill="url(#portalBg)"/>
+    <rect x="2" y="2" width="876" height="2" fill="#7e22ce"/>
+    <rect x="2" y="2" width="2" height="120" fill="#7e22ce"/>
+    <rect x="2" y="120" width="876" height="2" fill="#3b0764"/>
+    <rect x="876" y="2" width="2" height="120" fill="#3b0764"/>
+
+    <!-- Icon Slot -->
+    <rect x="24" y="22" width="80" height="80" fill="#090412"/>
+    <rect x="24" y="22" width="80" height="2" fill="#040108"/>
+    <rect x="24" y="22" width="2" height="80" fill="#040108"/>
+    <rect x="24" y="100" width="80" height="2" fill="#581c87"/>
+    <rect x="102" y="22" width="2" height="80" fill="#581c87"/>
+  </g>
+
+  <g shape-rendering="crispEdges" >
+<rect x="36" y="30" width="56" height="4" fill="#0b0714"/>
+<rect x="32" y="34" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="34" width="4" height="4" fill="#2e1065"/>
+<rect x="44" y="34" width="40" height="4" fill="#0b0714"/>
+<rect x="84" y="34" width="4" height="4" fill="#2e1065"/>
+<rect x="88" y="34" width="8" height="4" fill="#0b0714"/>
+<rect x="32" y="38" width="4" height="4" fill="#0b0714"/>
+<rect x="36" y="38" width="12" height="4" fill="#2e1065"/>
+<rect x="48" y="38" width="32" height="4" fill="#0b0714"/>
+<rect x="80" y="38" width="12" height="4" fill="#2e1065"/>
+<rect x="92" y="38" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="42" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="42" width="4" height="4" fill="#2e1065"/>
+<rect x="44" y="42" width="40" height="4" fill="#6b21a8"/>
+<rect x="84" y="42" width="4" height="4" fill="#2e1065"/>
+<rect x="88" y="42" width="8" height="4" fill="#0b0714"/>
+<rect x="32" y="46" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="46" width="8" height="4" fill="#6b21a8"/>
+<rect x="48" y="46" width="12" height="4" fill="#9333ea"/>
+<rect x="60" y="46" width="8" height="4" fill="#c084fc"/>
+<rect x="68" y="46" width="12" height="4" fill="#9333ea"/>
+<rect x="80" y="46" width="8" height="4" fill="#6b21a8"/>
+<rect x="88" y="46" width="8" height="4" fill="#0b0714"/>
+<rect x="32" y="50" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="50" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="50" width="8" height="4" fill="#9333ea"/>
+<rect x="52" y="50" width="24" height="4" fill="#c084fc"/>
+<rect x="76" y="50" width="8" height="4" fill="#9333ea"/>
+<rect x="84" y="50" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="50" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="54" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="54" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="54" width="4" height="4" fill="#9333ea"/>
+<rect x="48" y="54" width="8" height="4" fill="#c084fc"/>
+<rect x="56" y="54" width="16" height="4" fill="#f5d0fe"/>
+<rect x="72" y="54" width="8" height="4" fill="#c084fc"/>
+<rect x="80" y="54" width="4" height="4" fill="#9333ea"/>
+<rect x="84" y="54" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="54" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="58" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="58" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="58" width="4" height="4" fill="#9333ea"/>
+<rect x="48" y="58" width="4" height="4" fill="#c084fc"/>
+<rect x="52" y="58" width="8" height="4" fill="#f5d0fe"/>
+<rect x="60" y="58" width="8" height="4" fill="#c084fc"/>
+<rect x="68" y="58" width="8" height="4" fill="#f5d0fe"/>
+<rect x="76" y="58" width="4" height="4" fill="#c084fc"/>
+<rect x="80" y="58" width="4" height="4" fill="#9333ea"/>
+<rect x="84" y="58" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="58" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="62" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="62" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="62" width="4" height="4" fill="#9333ea"/>
+<rect x="48" y="62" width="4" height="4" fill="#c084fc"/>
+<rect x="52" y="62" width="8" height="4" fill="#f5d0fe"/>
+<rect x="60" y="62" width="8" height="4" fill="#c084fc"/>
+<rect x="68" y="62" width="8" height="4" fill="#f5d0fe"/>
+<rect x="76" y="62" width="4" height="4" fill="#c084fc"/>
+<rect x="80" y="62" width="4" height="4" fill="#9333ea"/>
+<rect x="84" y="62" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="62" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="66" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="66" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="66" width="4" height="4" fill="#9333ea"/>
+<rect x="48" y="66" width="8" height="4" fill="#c084fc"/>
+<rect x="56" y="66" width="16" height="4" fill="#f5d0fe"/>
+<rect x="72" y="66" width="8" height="4" fill="#c084fc"/>
+<rect x="80" y="66" width="4" height="4" fill="#9333ea"/>
+<rect x="84" y="66" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="66" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="70" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="70" width="4" height="4" fill="#6b21a8"/>
+<rect x="44" y="70" width="8" height="4" fill="#9333ea"/>
+<rect x="52" y="70" width="24" height="4" fill="#c084fc"/>
+<rect x="76" y="70" width="8" height="4" fill="#9333ea"/>
+<rect x="84" y="70" width="8" height="4" fill="#6b21a8"/>
+<rect x="92" y="70" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="74" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="74" width="8" height="4" fill="#6b21a8"/>
+<rect x="48" y="74" width="12" height="4" fill="#9333ea"/>
+<rect x="60" y="74" width="8" height="4" fill="#c084fc"/>
+<rect x="68" y="74" width="12" height="4" fill="#9333ea"/>
+<rect x="80" y="74" width="8" height="4" fill="#6b21a8"/>
+<rect x="88" y="74" width="8" height="4" fill="#0b0714"/>
+<rect x="32" y="78" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="78" width="4" height="4" fill="#2e1065"/>
+<rect x="44" y="78" width="40" height="4" fill="#6b21a8"/>
+<rect x="84" y="78" width="4" height="4" fill="#2e1065"/>
+<rect x="88" y="78" width="8" height="4" fill="#0b0714"/>
+<rect x="32" y="82" width="4" height="4" fill="#0b0714"/>
+<rect x="36" y="82" width="12" height="4" fill="#2e1065"/>
+<rect x="48" y="82" width="32" height="4" fill="#0b0714"/>
+<rect x="80" y="82" width="12" height="4" fill="#2e1065"/>
+<rect x="92" y="82" width="4" height="4" fill="#0b0714"/>
+<rect x="32" y="86" width="8" height="4" fill="#0b0714"/>
+<rect x="40" y="86" width="4" height="4" fill="#2e1065"/>
+<rect x="44" y="86" width="40" height="4" fill="#0b0714"/>
+<rect x="84" y="86" width="4" height="4" fill="#2e1065"/>
+<rect x="88" y="86" width="8" height="4" fill="#0b0714"/>
+<rect x="36" y="90" width="56" height="4" fill="#0b0714"/>
+</g>
+
+  <!-- Floating Portal Particles -->
+  <g shape-rendering="crispEdges">
+    <rect class="p1" x="110" y="34" width="4" height="4" fill="#d8b4fe"/>
+    <rect class="p2" x="114" y="84" width="3" height="3" fill="#e879f9"/>
+    <rect class="p1" x="676" y="28" width="3" height="3" fill="#c084fc"/>
+    <rect class="p2" x="664" y="92" width="4" height="4" fill="#a855f7"/>
+  </g>
+
+  <!-- Title + Domain Pill -->
+  <text class="txt" x="126" y="47" fill="#f8fafc" font-size="21" font-weight="800">猴某妙妙屋</text>
+  <g shape-rendering="crispEdges">
+    <rect x="246" y="28" width="120" height="24" fill="#2e1065"/>
+    <rect x="246" y="28" width="120" height="2" fill="#9333ea"/>
+    <rect x="246" y="50" width="120" height="2" fill="#1e0645"/>
+  </g>
+  <text class="txt" x="306" y="45" text-anchor="middle" fill="#e9d5ff" font-size="13.5" font-weight="700">houmou.xyz</text>
+
+  <!-- Subtitle & Coordinates -->
+  <text class="txt" x="126" y="74" fill="#cbd5e1" font-size="14.5">Minecraft 暗夜像素风个人站 · 导航枢纽、推文与日常折腾入口</text>
+  <text class="txt" x="126" y="98" fill="#c084fc" font-size="13">◈ 下界传送门已激活 · 固定暗夜主题 · 点击卡片直接传送至个人主页</text>
+
+  <!-- Right Minecraft Action Button -->
+  <g shape-rendering="crispEdges">
+    <rect x="692" y="36" width="160" height="52" fill="#080311"/>
+    <rect x="694" y="38" width="156" height="48" fill="#581c87"/>
+    <rect x="694" y="38" width="156" height="3" fill="#c084fc"/>
+    <rect x="694" y="38" width="3" height="48" fill="#c084fc"/>
+    <rect x="694" y="83" width="156" height="3" fill="#2e1065"/>
+    <rect x="847" y="38" width="3" height="48" fill="#2e1065"/>
+  </g>
+  <text class="txt" x="772" y="68" text-anchor="middle" fill="#faf5ff" font-size="15.5" font-weight="700">点击传送  ▶</text>
+</svg>

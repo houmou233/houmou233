@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 118" width="880" height="118">
+  <style>
+    .txt { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'Consolas', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', monospace, sans-serif; }
+  </style>
+
+  
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="0" width="880" height="118" fill="#05070c"/>
+    <rect x="2" y="2" width="876" height="114" fill="#111622"/>
+    <rect x="2" y="2" width="876" height="2" fill="#2b364a"/>
+    <rect x="2" y="2" width="2" height="114" fill="#2b364a"/>
+    <rect x="2" y="114" width="876" height="2" fill="#090c14"/>
+    <rect x="876" y="2" width="2" height="114" fill="#090c14"/>
+  </g>
+
+  <!-- World Icon Frame -->
+  
+  <g shape-rendering="crispEdges">
+    <rect x="22" y="19" width="80" height="80" fill="#182030"/>
+    <rect x="22" y="19" width="80" height="2" fill="#090c12"/>
+    <rect x="22" y="19" width="2" height="80" fill="#090c12"/>
+    <rect x="24" y="97" width="78" height="2" fill="#334059"/>
+    <rect x="100" y="21" width="2" height="78" fill="#334059"/>
+  </g>
+  <g shape-rendering="crispEdges" >
+<rect x="38" y="29" width="48" height="4" fill="#070a12"/>
+<rect x="34" y="33" width="4" height="4" fill="#070a12"/>
+<rect x="38" y="33" width="48" height="4" fill="#94a3b8"/>
+<rect x="86" y="33" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="37" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="37" width="8" height="4" fill="#94a3b8"/>
+<rect x="42" y="37" width="40" height="4" fill="#38bdf8"/>
+<rect x="82" y="37" width="8" height="4" fill="#94a3b8"/>
+<rect x="90" y="37" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="41" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="41" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="41" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="41" width="40" height="4" fill="#e0f2fe"/>
+<rect x="82" y="41" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="41" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="41" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="45" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="45" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="45" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="45" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="45" width="32" height="4" fill="#38bdf8"/>
+<rect x="78" y="45" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="45" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="45" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="45" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="49" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="49" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="49" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="49" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="49" width="4" height="4" fill="#38bdf8"/>
+<rect x="50" y="49" width="24" height="4" fill="#e0f2fe"/>
+<rect x="74" y="49" width="4" height="4" fill="#38bdf8"/>
+<rect x="78" y="49" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="49" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="49" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="49" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="53" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="53" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="53" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="53" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="53" width="4" height="4" fill="#38bdf8"/>
+<rect x="50" y="53" width="4" height="4" fill="#e0f2fe"/>
+<rect x="54" y="53" width="16" height="4" fill="#4ade80"/>
+<rect x="70" y="53" width="4" height="4" fill="#e0f2fe"/>
+<rect x="74" y="53" width="4" height="4" fill="#38bdf8"/>
+<rect x="78" y="53" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="53" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="53" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="53" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="57" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="57" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="57" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="57" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="57" width="4" height="4" fill="#38bdf8"/>
+<rect x="50" y="57" width="4" height="4" fill="#e0f2fe"/>
+<rect x="54" y="57" width="16" height="4" fill="#4ade80"/>
+<rect x="70" y="57" width="4" height="4" fill="#e0f2fe"/>
+<rect x="74" y="57" width="4" height="4" fill="#38bdf8"/>
+<rect x="78" y="57" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="57" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="57" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="57" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="61" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="61" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="61" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="61" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="61" width="4" height="4" fill="#38bdf8"/>
+<rect x="50" y="61" width="24" height="4" fill="#e0f2fe"/>
+<rect x="74" y="61" width="4" height="4" fill="#38bdf8"/>
+<rect x="78" y="61" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="61" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="61" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="61" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="65" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="65" width="4" height="4" fill="#94a3b8"/>
+<rect x="38" y="65" width="4" height="4" fill="#38bdf8"/>
+<rect x="42" y="65" width="4" height="4" fill="#e0f2fe"/>
+<rect x="46" y="65" width="32" height="4" fill="#38bdf8"/>
+<rect x="78" y="65" width="4" height="4" fill="#e0f2fe"/>
+<rect x="82" y="65" width="4" height="4" fill="#38bdf8"/>
+<rect x="86" y="65" width="4" height="4" fill="#94a3b8"/>
+<rect x="90" y="65" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="69" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="69" width="8" height="4" fill="#94a3b8"/>
+<rect x="42" y="69" width="40" height="4" fill="#38bdf8"/>
+<rect x="82" y="69" width="8" height="4" fill="#94a3b8"/>
+<rect x="90" y="69" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="73" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="73" width="56" height="4" fill="#1e1b2e"/>
+<rect x="90" y="73" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="77" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="77" width="4" height="4" fill="#1e1b2e"/>
+<rect x="38" y="77" width="48" height="4" fill="#4c1d95"/>
+<rect x="86" y="77" width="4" height="4" fill="#1e1b2e"/>
+<rect x="90" y="77" width="4" height="4" fill="#070a12"/>
+<rect x="30" y="81" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="81" width="56" height="4" fill="#1e1b2e"/>
+<rect x="90" y="81" width="4" height="4" fill="#070a12"/>
+<rect x="34" y="85" width="56" height="4" fill="#070a12"/>
+</g>
+
+  <!-- Server / World Title & Symmetrical Mode Tag -->
+  <text class="txt" x="124" y="43" fill="#f8fafc" font-size="20" font-weight="800">rat-c2</text>
+  <g shape-rendering="crispEdges">
+    <rect x="212" y="25" width="175" height="23" fill="#1a2336"/>
+    <rect x="212" y="25" width="175" height="2" fill="#334155"/>
+  </g>
+  <text class="txt" x="299" y="41" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">WebSocket · 跨端管控</text>
+
+  <!-- MOTD Description -->
+  <text class="txt" x="124" y="71" fill="#94a3b8" font-size="14">C2 服务端 + Web 管理面板 + Android 客户端：设备管理、指令下发与数据回传</text>
+
+  <!-- Tech Tags -->
+  <text class="txt" x="124" y="96" fill="#38bdf8" font-size="13" font-weight="600">◆ Kotlin   ◆ Android   ◆ WebSocket   ◆ Web 管理面板</text>
+
+  <!-- Right 5-Bar Emerald Ping + Open Repo Button -->
+  <text class="txt" x="806" y="38" text-anchor="end" fill="#4ade80" font-size="12" font-weight="700">ONLINE</text>
+  <g shape-rendering="crispEdges"><rect x="816" y="38" width="4" height="6" fill="#052e16"/><rect x="816" y="38" width="4" height="5" fill="#22c55e"/><rect x="816" y="38" width="4" height="2" fill="#86efac"/><rect x="822" y="34" width="4" height="10" fill="#052e16"/><rect x="822" y="34" width="4" height="9" fill="#22c55e"/><rect x="822" y="34" width="4" height="2" fill="#86efac"/><rect x="828" y="30" width="4" height="14" fill="#052e16"/><rect x="828" y="30" width="4" height="13" fill="#22c55e"/><rect x="828" y="30" width="4" height="2" fill="#86efac"/><rect x="834" y="26" width="4" height="18" fill="#052e16"/><rect x="834" y="26" width="4" height="17" fill="#22c55e"/><rect x="834" y="26" width="4" height="2" fill="#86efac"/><rect x="840" y="22" width="4" height="22" fill="#052e16"/><rect x="840" y="22" width="4" height="21" fill="#22c55e"/><rect x="840" y="22" width="4" height="2" fill="#86efac"/></g>
+
+  <g shape-rendering="crispEdges">
+    <rect x="720" y="62" width="132" height="36" fill="#080b12"/>
+    <rect x="722" y="64" width="128" height="32" fill="#1e293b"/>
+    <rect x="722" y="64" width="128" height="2" fill="#475569"/>
+    <rect x="722" y="64" width="2" height="32" fill="#475569"/>
+    <rect x="722" y="94" width="128" height="2" fill="#0f172a"/>
+  </g>
+  <text class="txt" x="786" y="85" text-anchor="middle" fill="#e2e8f0" font-size="13.5" font-weight="700">进入仓库 ↗</text>
+</svg>
